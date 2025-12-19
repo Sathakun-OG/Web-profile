@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>My Profile</title>
+<style>
+body { font-family: Arial, Helvetica, sans-serif; margin: 0; background: #f5f7fb; color: #333; }
+header { background: #1f2937; color: #fff; padding: 2rem; text-align: center; }
+header img {width: 120px;height: 120px;border-radius: 50%;object-fit: cover;object-position: center 10%;}
+
+@media (max-width: 600px) {
+header img { width: 360px; height: 360px; }
+}
+section { max-width: 900px; margin: 1.5rem auto; background: #fff; padding: 1.5rem; border-radius: 10px; box-shadow: 0 8px 20px rgba(0,0,0,0.08); }
+h2 { border-bottom: 2px solid #e5e7eb; padding-bottom: .5rem; }
+ul { padding-left: 1.2rem; }
+.skills span { display: inline-block; background: #e0e7ff; color: #1e3a8a; padding: .4rem .7rem; border-radius: 999px; margin: .3rem; font-size: .9rem; }
+.project { margin-bottom: 1rem; }
+.contact a { color: #2563eb; text-decoration: none; }
+form { display: grid; gap: .8rem; }
+input, textarea, button { padding: .6rem; font-size: 1rem; }
+button { background: #2563eb; color: #fff; border: none; border-radius: 6px; cursor: pointer; }
+button:hover { background: #1d4ed8; }
+footer { text-align: center; padding: 1rem; color: #6b7280; }
+</style>
+</head>
+<body>
+
+  <header>
+    <img src="profile.jpg" alt="Profile Picture" />
+    <h1>Sathakun Kampong</h1>
+    <p>#gooming</p>
+  </header>
+
+  <section>
+    <h2>Education</h2>
+    <ul>
+      <li>Bachelor of Science Program in Informatics for Digital Economy (International Program) – KMUTNB University (2025–2029)</li>
+      <li>High School Diploma – petpittayakom School</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <div class="skills">
+      <span>HTML</span>
+      <span>Python</span>
+      <span>Problem Solving</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>Project Experiences</h2>
+    <div class="project">
+      <strong>Personal Portfolio Website</strong>
+      <p>Designed and built a responsive portfolio website using HTML.</p>
+    </div>
+    <div class="project">
+      <strong>Simple To-Do App</strong>
+      <p>Created a Password generator.</p>
+    </div>
+  </section>
+
+  <section class="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:goyomandan@email.com">goyomandan@gmail.com</a></p>
+    <p>Phone Number: <a href="#">0952986787</a></p>
+  </section>
+
+  <section>
+    <h2>Comments</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required />
+      <textarea rows="4" placeholder="Write a comment..." required></textarea>
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+
+  <footer>
+    © 2025 Your Name. All rights reserved.
+  </footer>
+
+</body>
+</html>
+
